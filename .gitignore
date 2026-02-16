@@ -1,0 +1,19 @@
+# Azurite local storage (emulator state)
+azurite/
+
+# Build outputs
+**/bin/
+**/obj/
+
+# IDE
+.vscode/
+.idea/
+*.user
+*.suo
+
+# NuGet
+*.nupkg
+packages/
+
+# Azure Functions
+local.settings.json
